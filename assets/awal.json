@@ -1,0 +1,165 @@
+{
+ "produk": [
+  {
+   "id": 1,
+   "nama": "Timbang hidup",
+   "grup": "utuh",
+   "harga": 24000,
+   "ket": "Ditimbang saat ayam masih hidup.",
+   "foto": ""
+  },
+  {
+   "id": 2,
+   "nama": "Timbang bersih",
+   "grup": "utuh",
+   "harga": 31000,
+   "ket": "Ditimbang setelah ayam dipotong dan dibersihkan.",
+   "foto": "utuh.webp"
+  },
+  {
+   "id": 3,
+   "nama": "Karkas/WB",
+   "grup": "utuh",
+   "harga": 33500,
+   "ket": "Ayam utuh tanpa kepala, ceker, dan jeroan.",
+   "foto": "utuh.webp"
+  },
+  {
+   "id": 4,
+   "nama": "Filet dada",
+   "grup": "potongan",
+   "harga": 44000,
+   "ket": "Daging dada tanpa tulang dan kulit.",
+   "foto": "filet-dada.webp"
+  },
+  {
+   "id": 5,
+   "nama": "Filet paha",
+   "grup": "potongan",
+   "harga": 43000,
+   "ket": "Daging paha tanpa tulang.",
+   "foto": ""
+  },
+  {
+   "id": 6,
+   "nama": "Dada",
+   "grup": "potongan",
+   "harga": 34000,
+   "ket": "Dada dengan tulang.",
+   "foto": ""
+  },
+  {
+   "id": 7,
+   "nama": "Paha utuh",
+   "grup": "potongan",
+   "harga": 35000,
+   "ket": "Paha atas dan bawah menyatu.",
+   "foto": "paha-utuh.webp"
+  },
+  {
+   "id": 8,
+   "nama": "Paha bawah",
+   "grup": "potongan",
+   "harga": 35000,
+   "ket": "Gampang dipegang, pas untuk digoreng.",
+   "foto": "paha-bawah.webp"
+  },
+  {
+   "id": 9,
+   "nama": "Paha atas",
+   "grup": "potongan",
+   "harga": 32000,
+   "ket": "Dagingnya tebal dan berlemak.",
+   "foto": "paha-atas.webp"
+  },
+  {
+   "id": 10,
+   "nama": "Sayap",
+   "grup": "potongan",
+   "harga": 35000,
+   "ket": "Sayap utuh, tinggal dibumbui.",
+   "foto": "sayap.webp"
+  },
+  {
+   "id": 11,
+   "nama": "Ceker",
+   "grup": "jeroan",
+   "harga": 18000,
+   "ket": "Untuk sup, seblak, atau dimsum.",
+   "foto": "ceker.webp"
+  },
+  {
+   "id": 12,
+   "nama": "Ati ampela",
+   "grup": "jeroan",
+   "harga": 20000,
+   "ket": "Hati dan ampela ayam.",
+   "foto": "ati-ampela.webp"
+  },
+  {
+   "id": 13,
+   "nama": "Usus",
+   "grup": "jeroan",
+   "harga": 21000,
+   "ket": "Untuk sate usus atau usus goreng.",
+   "foto": "usus.webp"
+  },
+  {
+   "id": 14,
+   "nama": "Kulit",
+   "grup": "jeroan",
+   "harga": 26000,
+   "ket": "",
+   "foto": ""
+  },
+  {
+   "id": 15,
+   "nama": "Tembolok",
+   "grup": "jeroan",
+   "harga": 14000,
+   "ket": "",
+   "foto": ""
+  },
+  {
+   "id": 16,
+   "nama": "Kerongkongan",
+   "grup": "jeroan",
+   "harga": 14000,
+   "ket": "",
+   "foto": ""
+  },
+  {
+   "id": 17,
+   "nama": "Tulang",
+   "grup": "jeroan",
+   "harga": 11000,
+   "ket": "",
+   "foto": ""
+  },
+  {
+   "id": 18,
+   "nama": "Kepala",
+   "grup": "jeroan",
+   "harga": 11000,
+   "ket": "",
+   "foto": ""
+  }
+ ],
+ "setelan": {
+  "wa": "6285223888889",
+  "alamat": "Jl. Sukanagara, Sindanggalih, Kec. Tawang, Kota Tasikmalaya, Jawa Barat 46115",
+  "maps": "https://maps.app.goo.gl/PbEMru7MnrPhGndR8",
+  "lat": "",
+  "lng": "",
+  "jam": "",
+  "bayar": "Tunai\nTransfer bank",
+  "info": "Berat pas dan ongkir dikonfirmasi admin lewat WhatsApp.",
+  "buka": "1",
+  "harga_per": "2026-12-31",
+  "waktu": "Secepatnya\nPagi\nSiang\nSore",
+  "info_ongkir": "Kami kirim ke seluruh Kota Tasikmalaya. Ongkirnya bisa gratis atau berbayar, admin kabari lewat WhatsApp sebelum ayam dikirim.",
+  "tj_segar": "Ayam dipotong segar setiap hari.",
+  "tj_halal": "Ya, ATAS sudah punya sertifikat halal.",
+  "tj_berat": ""
+ }
+}
