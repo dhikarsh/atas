@@ -1,8 +1,8 @@
 # Web ATAS Ayam Tasikmalaya
 
-Alamat web: https://dhikarsh.github.io/atas/
+Alamat web: https://ayamatas.pages.dev/
 
-Web ini statis dan tayang lewat GitHub Pages. Pesanan dikirim pembeli ke WhatsApp admin.
+Web ini statis dan tayang lewat Cloudflare Pages (proyek `ayamatas`), otomatis diperbarui dari cabang `main`. Pesanan dikirim pembeli ke WhatsApp admin.
 
 ## Ubah harga
 

@@ -3,7 +3,7 @@
 const KOLOM_HARGA = ['id', 'nama', 'kelompok', 'harga per kg', 'keterangan', 'foto', 'tampil'];
 const KOLOM_PESANAN = ['kode', 'masuk', 'status', 'nama', 'whatsapp', 'cara', 'jadwal', 'waktu', 'pesanan', 'total kg', 'total ayam', 'bayar', 'alamat', 'patokan', 'lokasi', 'catatan', 'ref'];
 const STATUS = ['Baru', 'Diproses', 'Siap / dikirim', 'Selesai', 'Batal'];
-const ASAL = 'https://dhikarsh.github.io/atas/assets/awal.json';
+const ASAL = 'https://ayamatas.pages.dev/assets/awal.json';
 const ZONA = 'Asia/Jakarta';
 
 /** Jalankan sekali. Membuat Google Sheet "ATAS: harga dan pesanan". Aman dijalankan ulang. */
