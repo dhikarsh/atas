@@ -21,4 +21,4 @@ Setelah tersambung, harga diubah dari Google Sheet (bisa lewat HP) dan setiap pe
 Isi sheet:
 - Harga: harga per kg, keterangan, dan kolom `tampil` (ya atau tidak). Produk baru perlu `id` angka yang belum dipakai.
 - Pesanan: satu baris per pesanan, ada pilihan status. Ongkir tidak dicatat karena dibayar ke driver.
-- Toko: nomor WhatsApp, alamat, jam buka, cara bayar, dan jawaban untuk pembeli. `buka` diisi 0 kalau toko tutup.
+- Toko: nomor WhatsApp, alamat, jam buka, dan cara bayar. `buka` diisi 0 kalau toko tutup.

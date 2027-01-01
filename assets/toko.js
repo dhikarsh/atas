@@ -95,8 +95,6 @@ function pasangToko() {
   const info = [S.alamat && `Alamat: ${h(S.alamat)}`, S.jam && `Jam buka: ${h(S.jam)}`].filter(Boolean).join('\n');
   $('.toko-kartu').innerHTML = `<div><b>Store ATAS Ayam Tasikmalaya</b>${info ? '\n' + info : ''}</div>${aman ? `<a class="tbl t-garis" ${aman}>Buka di Google Maps</a>` : ''}`;
   $('.infotoko').innerHTML = `${info ? `<p>${info}</p>` : ''}${aman ? `<a ${aman}>Lokasi store di Google Maps</a><br>` : ''}${S.wa ? `<a href="https://wa.me/${h(S.wa)}" target="_blank" rel="noopener">WhatsApp +${h(S.wa)}</a>` : ''}`;
-  const tj = [['Ayamnya dipotong kapan?', S.tj_segar], ['Halal?', S.tj_halal], ['Kirim ke mana, ongkirnya berapa?', S.info_ongkir], ['Kalau beratnya tidak pas?', S.tj_berat]].filter(x => x[1]);
-  $('.tanya').hidden = !tj.length; $('.tanya dl').innerHTML = tj.map(([q, a]) => `<div><dt>${q}</dt><dd>${h(a)}</dd></div>`).join('');
   $('.infoongkir').hidden = !S.info_ongkir; $('.infoongkir').textContent = S.info_ongkir || '';
   $('.langsung').hidden = !S.wa; $('.langsung a').href = wa(S.wa, 'Halo ATAS, saya mau tanya dulu sebelum pesan.');
   const wk = (S.waktu || 'Secepatnya\nPagi\nSiang\nSore').split('\n').map(x => x.trim()).filter(Boolean); $('#jam').innerHTML = wk.map(x => `<option ${x === K.isi.jam ? 'selected' : ''}>${h(x)}</option>`).join('');
