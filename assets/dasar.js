@@ -6,15 +6,16 @@ window.ATAS = (() => {
   const uang = n => `<i>Rp</i>${angka(n)}`;
   const kg = n => Number(n).toLocaleString('id-ID', { maximumFractionDigits: 2 }) + ' kg';
   const tgl = (s, o) => new Date(s.slice(0, 10) + 'T12:00:00').toLocaleDateString('id-ID', o || { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
-  const foto = (f, kecil) => /^https:/.test(f) ? f : 'assets/foto/' + (kecil ? 'kecil/' : '') + encodeURIComponent(f);
-  const SERVER = window.ATAS_SERVER || '', INGAT = 'atas-toko';
+  const foto = (f, kecil) => /^(https:|\/foto\/)/.test(f) ? f : 'assets/foto/' + (kecil ? 'kecil/' : '') + encodeURIComponent(f);
+  const SERVER = window.ATAS_DEMO ? '' : '/api', INGAT = 'atas-toko';
   const kini = () => new Date(Date.now() + 7 * 36e5).toISOString().slice(0, 19).replace('T', ' '); // WIB
   async function tanya(a, d, batas) {
     const c = new AbortController(), w = setTimeout(() => c.abort(), batas);
-    // text/plain supaya browser tidak mengirim preflight, yang tidak dilayani Apps Script.
-    try { const r = await fetch(SERVER, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ a, d }), signal: c.signal }), j = await r.json(); if (!j.ok) throw Object.assign(new Error(j.pesan), { kode: j.kode || 400 }); return j; }
+    try { const r = await fetch(SERVER, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ a, d }), signal: c.signal }), j = await r.json(); if (!j.ok) throw Object.assign(new Error(j.pesan), { kode: j.kode }); return j; }
     finally { clearTimeout(w); }
   }
+  // Untuk halaman admin: kesalahan jaringan diterjemahkan.
+  const api = (a, d = {}) => tanya(a, d, 30000).catch(e => { throw e.name === 'AbortError' || e instanceof TypeError || e instanceof SyntaxError ? new Error('Server belum bisa dihubungi. Cek internet, lalu coba lagi.') : e; });
   // Data toko: salinan terakhir atau awal.json dulu supaya cepat, lalu yang terbaru dari server.
   async function tokoCepat() {
     if (SERVER) try { const s = JSON.parse(localStorage.getItem(INGAT)); if (s?.produk?.length) return s; } catch {}
@@ -54,5 +55,8 @@ window.ATAS = (() => {
     if (o.catatan) b.push(`Catatan: ${satu(o.catatan)}`);
     return b.join('\n');
   }
-  return { $, $$, h, rp, uang, angka, kg, tgl, foto, tokoCepat, tokoBaru, pesan, kini, roti, wa, pesanOrder };
+  // Balasan admin ke pembeli. Ongkir diketik admin di WhatsApp dan tidak dicatat.
+  const pesanBalas = o => [`Halo ${o.nama}, ini ATAS Ayam Tasikmalaya.`, `Pesanan ${o.kode} sudah kami terima:`, '', rincian(o), '', `*Subtotal: ${rp(o.subtotal)}*`, '',
+    `${o.metode === 'kirim' ? 'Dikirim' : 'Diambil'}: ${tgl(o.tanggal)}, ${o.jam}`, `Bayar: ${o.bayar}`, ...(o.metode === 'kirim' ? ['Ongkir: '] : [])].join('\n');
+  return { api, pesanBalas, $, $$, h, rp, uang, angka, kg, tgl, foto, tokoCepat, tokoBaru, pesan, kini, roti, wa, pesanOrder };
 })();
