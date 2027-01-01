@@ -14,7 +14,7 @@ Buka halaman admin, masuk, pilih Harga, ganti angkanya, lalu tekan Simpan harga.
 1. Buka D1 SQL database, tekan Create Database, beri nama `atas`, lalu Create.
 2. Buka Workers & Pages, pilih `ayamatas`, lalu Settings.
 3. Di Bindings, tekan Add, pilih D1 database bindings. Isi Variable name dengan `DB` dan pilih database `atas`.
-4. Di Variables and Secrets, tekan Add. Isi nama `SANDI`, isi nilainya dengan kata sandi admin (minimal 10 karakter), tekan Encrypt, lalu Save.
+4. Di Variables and Secrets, tekan Add. Isi nama `SANDI`, isi nilainya dengan kata sandi admin (minimal 10 karakter), pilih Type Secret, lalu Save.
 5. Deploy ulang. Tabel dan daftar harga awal dibuat otomatis.
 
 Ganti kata sandi: ubah nilai `SANDI`, lalu deploy ulang. Semua perangkat akan keluar dan perlu masuk lagi.
